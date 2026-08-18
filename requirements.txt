@@ -1,0 +1,9 @@
+streamlit
+youtube-transcript-api
+langchain
+langchain-openai
+langchain-text-splitters
+langchain-community
+faiss-cpu
+python-dotenv
+tiktoken
